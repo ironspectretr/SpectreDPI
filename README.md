@@ -26,7 +26,7 @@ Modern Windows 11 Acrylic GUI for GoodbyeDPI with system tray control, blacklist
 ### Running from Source
 
 ```powershell
-git clone [https://github.com/ironspectretr/SpectreDPI.git](https://github.com/ironspectretr/SpectreDPI.git)
+git clone https://github.com/ironspectretr/SpectreDPI.git
 cd SpectreDPI
 python -m venv .venv
 .venv\Scripts\activate

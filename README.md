@@ -51,8 +51,8 @@ python -m nuitka --standalone --enable-plugin=pyside6 --windows-console-mode=dis
 
 This software is provided strictly for lawful, educational, and ethical purposes.
 
-- **Prohibited Use:** SpectreDPI must **not** be used for malicious activities, unlawful acts, unauthorized access, or causing harm or disruption to third parties or systems.
-- **User Responsibility:** All legal, administrative, and technical responsibility arising from the use or misuse of this software rests **solely and entirely with the user**.
+- **Prohibited Use:** SpectreDPI must not be used for malicious activities, unlawful acts, unauthorized access, or causing harm or disruption to third parties or systems.
+- **User Responsibility:** All legal, administrative, and technical responsibility arising from the use or misuse of this software rests solely and entirely with the user.
 - **No Liability:** The author and contributors provide this project "as is" without warranty of any kind and assume no liability for any damages, policy violations, or legal consequences resulting from its use.
 
 ## License
@@ -60,6 +60,7 @@ This software is provided strictly for lawful, educational, and ethical purposes
 This project is licensed under the [MIT License](LICENSE).
 
 Underlying DPI binaries from [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) and [GoodbyeDPI-Turkey](https://github.com/cagritaskn/GoodbyeDPI-Turkey) remain subject to their respective licenses.
+
 ---
 
 *Developed with assistance from Gemini.*

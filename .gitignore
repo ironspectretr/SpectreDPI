@@ -1,0 +1,21 @@
+# Python & sanal ortam
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Nuitka & derleme çıktıları
+*.build/
+*.dist/
+*.onefile-build/
+*.exe
+*.zip
+release/
+
+# Yerel veri ve çekirdek klasörleri
+data/
+bin/

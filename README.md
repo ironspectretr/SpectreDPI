@@ -60,3 +60,6 @@ This software is provided strictly for lawful, educational, and ethical purposes
 This project is licensed under the [MIT License](LICENSE).
 
 Underlying DPI binaries from [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) and [GoodbyeDPI-Turkey](https://github.com/cagritaskn/GoodbyeDPI-Turkey) remain subject to their respective licenses.
+---
+
+*Developed with assistance from Gemini.*
